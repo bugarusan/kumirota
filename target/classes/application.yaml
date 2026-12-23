@@ -1,3 +1,9 @@
 spring:
   application:
     name: kumirota
+
+  datasource:
+    url: ${KUMIROTA_DB_URL}
+    username: ${KUMIROTA_DB_USERNAME}
+    password: ${KUMIROTA_DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
